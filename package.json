@@ -1,0 +1,24 @@
+{
+  "name": "nodejs-cloudwatch-agent-test",
+  "version": "1.0.0",
+  "description": "Sample Node.js project for CloudWatch Agent logging",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "winston": "^3.10.0",
+    "winston-daily-rotate-file": "^4.7.1",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": ["nodejs", "cloudwatch-agent", "logging", "aws"],
+  "author": "Ankit Tyagi",
+  "license": "MIT"
+}

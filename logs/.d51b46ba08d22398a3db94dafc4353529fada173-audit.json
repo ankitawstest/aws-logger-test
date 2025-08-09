@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/Users/apple/atptest/logs/.d51b46ba08d22398a3db94dafc4353529fada173-audit.json",
+    "files": [
+        {
+            "date": 1754734610018,
+            "name": "/Users/apple/atptest/logs/application-2025-08-09.log",
+            "hash": "2e31298ef0150a7ea8ec2bf645d790b00fabfdd344d8bf8664f1eb2915d835ee"
+        }
+    ],
+    "hashType": "sha256"
+}
